@@ -1,119 +1,274 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Complete web</title>
-    <link rel="stylesheet" href="style1.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Travel Booking</title>
+
+<link rel="stylesheet" href="style1.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
 </head>
+
 <body>
-    <header id="navbar">
 
-    <img src="LOGO.png" alt="" width="250px" height="150px">
+<!-- ================= NAVBAR ================= -->
 
-    <nav>
-        <ul>
-            <li> <a href="index.html"> Home </a> </li>
-            <li> <a href="about.html"> About </a></li>
-            <li> <a href=""> Contact </a> </li>
-            <li> <a href=""> YourBookings </a> </li>
-        </ul>
-    </nav>
+<header id="navbar">
 
-    <div>
-    <i class="fa-regular fa-circle-user"></i>
-    <i class="fa-solid fa-magnifying-glass"></i>
-    </div>
+<div class="logo">
+<img src="Images/LOGO.png" alt="logo">
+</div>
 
-    <button> Login / Signup </button>
-    </header>
+<nav>
+<ul>
 
-    <!-- =============== header tag end ================== -->
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="#">Contact</a></li>
+<li><a href="#">Your Bookings</a></li>
 
-    <main>
-        <section id="firstpage">
+</ul>
+</nav>
 
-            <div class="bookings">
-                <!-- <h1>BOOK YOUR TOUR</h1> -->
+<div class="icons">
 
-                <a href="flights.html"> <div class="box"> <img src="Images/flight.jpg" alt=""> <p>FLIGHTS</p> </div> </a>
-                <a href=""> <div class="box"> <img src="Images/train.jpg" alt=""> <p>TRAINS</p> </div> </a>
-                <a href=""> <div class="box"> <img src="Images/buses.jpeg" alt=""> <p>BUSES</p> </div> </a>
-                <a href=""> <div class="box"> <img src="Images/Hotel.jfif" alt=""> <p>HOTELS</p> </div> </a>
-                <a href=""> <div class="box"> <img src="Images/appartment.jpg" alt=""> <p>AIRBNB</p> </div> </a>
-                <a href=""> <div class="box"> <img src="Images/kerela.avif" alt=""> <p>PACKAGES</p> </div> </a>
+<i class="fa-regular fa-circle-user"></i>
+<i class="fa-solid fa-magnifying-glass"></i>
 
-            </div>  
+</div>
 
-        </section>
+<button class="login-btn" onclick="location.href='login.html'">Login / Signup</button>
 
-        <!-- ======================== FIRST PAGE END ======================== -->
+</header>
 
-        <br><br><br><br>
-        
-        <section id="secondpage">
-            <h1>HOLIDAY PACKAGES</h1>
-            <div class="packages">
 
-               <div class="box2"> <img src="Images/Kashmir.png" alt=""> <p>KASHMIR TOUR</p> </div>
-               <div class="box2"> <img src="Images/Ujjain.webp" alt=""> <p>UJJAIN TOUR</p> </div>
-               <div class="box2"> <img src="Images/Andaman.webp" alt=""> <p>ANDAMAN & NICOBAR TOUR</p> </div>
+<!-- ================= LANDING SECTION ================= -->
 
-            </div>
-        </section>
+<section class="landing">
 
-        <!-- ======================== SECOND PAGE END ======================== -->
+<h1>Explore The World With Us</h1>
 
-        <br><br><br><br>
+<p>Book Flights, Hotels, Trains and Holiday Packages Easily</p>
 
-        <section id="thirdpage">
-            <h1>PNR STATUS</h1>
-            <div class="pnr">
-            <div class="box3"> <img src="Images/train.jpg" alt=""> <p>TRAIN STATUS</p> </div>
-            <div class="box3"> <img src="Images/flight.jpg" alt=""> <p>FLIGHT STATUS</p> </div>
-            </div>
-        </section>
+<button>Start Your Journey</button>
 
-        <!-- ========================== THIRD PAGE END =========================== -->
+</section>
 
-    </main>
 
-       <!-- ========================== MAIN TAG END =========================== -->
+<!-- ================= FIRST PAGE ================= -->
 
-    <footer id="footer">
+<section id="firstpage">
 
-    <div class="footer-container">
+<h2>Book Your Travel</h2>
 
-        <div class="box4">
-            <h3>Company</h3>
-            <p>About Us</p>
-            <p>Careers</p>
-            <p>Contact</p>
-        </div>
+<div class="bookings">
 
-        <div class="box4">
-            <h3>Services</h3>
-            <p>Flights</p>
-            <p>Hotels</p>
-            <p>Train Booking</p>
-        </div>
+<a href="flights.html">
+<div class="box">
+<img src="Images/flight.jpg">
+<p>Flights</p>
+</div>
+</a>
 
-        <div class="box4">
-            <h3>Support</h3>
-            <p>Help Center</p>
-            <p>Cancellation</p>
-            <p>Refund Status</p>
-        </div>
+<a href="trains.html">
+<div class="box">
+<img src="Images/train.jpg">
+<p>Trains</p>
+</div>
+</a>
 
-        <div class="box4">
-            <h3>Follow Us</h3>
-            <p>Instagram</p>
-            <p>LinkedIn</p>
-            <p>Twitter</p>
-        </div>
+<a href="buses.html">
+<div class="box">
+<img src="Images/buses.jpeg">
+<p>Buses</p>
+</div>
+</a>
 
-    </div>
+<a href="hotels.html">
+<div class="box">
+<img src="Images/Hotel.jfif">
+<p>Hotels</p>
+</div>
+</a>
+
+<a href="airbnb.html">
+<div class="box">
+<img src="Images/appartment.jpg">
+<p>Airbnb</p>
+</div>
+</a>
+
+<a href="packages.html">
+<div class="box">
+<img src="Images/kerela.avif">
+<p>Packages</p>
+</div>
+</a>
+
+</div>
+
+</section>
+
+
+<!-- ================= SECOND PAGE ================= -->
+
+<section id="secondpage">
+
+<h2>Holiday Packages</h2>
+
+<div class="packages">
+
+<a href="#">
+<div class="box2">
+<img src="Images/Kashmir.png">
+<p>Kashmir Tour</p>
+</div>
+</a>
+
+<a href="#">
+<div class="box2">
+<img src="Images/Ujjain.webp">
+<p>Ujjain Tour</p>
+</div>
+</a>
+
+<a href="#">
+<div class="box2">
+<img src="Images/Andaman.webp">
+<p>Andaman & Nicobar Tour</p>
+</div>
+</a>
+
+</div>
+
+</section>
+
+
+<!-- ================= THIRD PAGE ================= -->
+
+<section id="thirdpage">
+
+<h2>Check Travel Status</h2>
+
+<div class="pnr">
+
+<a href="#">
+<div class="box3">
+<img src="Images/train.jpg">
+<p>Train PNR Status</p>
+</div>
+</a>
+
+<a href="#">
+<div class="box3">
+<img src="Images/flight.jpg">
+<p>Flight Status</p>
+</div>
+</a>
+
+</div>
+
+</section>
+
+
+<!-- ================= FOURTH PAGE ================= -->
+
+<section class="destinations">
+
+<h2>Popular Destinations</h2>
+
+<div class="destination-container">
+
+<a href="#">
+<div class="destination-card">
+<img src="Images/Goa.jpg">
+<p>Goa</p>
+</div>
+</a>
+
+<a href="#">
+<div class="destination-card">
+<img src="Images/Manali.jpg">
+<p>Manali</p>
+</div>
+</a>
+
+<a href="#">
+<div class="destination-card">
+<img src="Images/Dubai.avif">
+<p>Dubai</p>
+</div>
+</a>
+
+<a href="#">
+<div class="destination-card">
+<img src="Images/kerela.avif">
+<p>Kerala</p>
+</div>
+</a>
+
+</div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer id="footer">
+
+<div class="footer-container">
+
+<div class="box4">
+
+<h3>Company</h3>
+
+<p>About Us</p>
+<p>Careers</p>
+<p>Contact</p>
+
+</div>
+
+<div class="box4">
+
+<h3>Services</h3>
+
+<p>Flights</p>
+<p>Hotels</p>
+<p>Train Booking</p>
+
+</div>
+
+<div class="box4">
+
+<h3>Support</h3>
+
+<p>Help Center</p>
+<p>Cancellation</p>
+<p>Refund Status</p>
+
+</div>
+
+<div class="box4">
+
+<h3>Follow Us</h3>
+
+<p>Instagram</p>
+<p>LinkedIn</p>
+<p>Twitter</p>
+
+</div>
+
+</div>
+
+<p class="copyright">
+© 2026 Travel Booking Website
+</p>
 
 </footer>
 
