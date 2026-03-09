@@ -199,7 +199,7 @@ width:260px;
 background:white;
 border-radius:12px;
 overflow:hidden;
-box-shadow:0 5px 15px rgba(0,0,0,0.1);
+box-shadow:0 5px 15px rgba(0, 0, 0, 0.1);
 transition:all 0.35s ease;
 cursor:pointer;
 }
@@ -368,11 +368,11 @@ align-items:center;
 gap:20px;
 }
 
-.hero h1{
+.landing h1{
 font-size:28px;
 }
 
-.hero{
+.landing{
 height:350px;
 }
 
